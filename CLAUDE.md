@@ -16,7 +16,7 @@ history carries one copy per release.
 One solution `src/SoftwareUpdater.sln` with exactly one project:
 
 - `src/SoftwareUpdater/SoftwareUpdater.csproj`, `OutputType` `WinExe`, `UseWindowsForms`, target
-  framework `net10.0-windows`, `RuntimeIdentifiers` `win-x64`.
+  framework `net11.0-windows`, `RuntimeIdentifiers` `win-x64`.
 
 Layout inside `src/SoftwareUpdater`:
 
@@ -63,7 +63,7 @@ dotnet build src/SoftwareUpdater.sln -c Release
 dotnet test src/SoftwareUpdater.sln
 ```
 
-- Single target framework `net10.0-windows` in both projects, no multi-targeting.
+- Single target framework `net11.0-windows` in both projects, no multi-targeting.
 - All build properties live directly in the `.csproj` files. There is **no**
   `Directory.Build.props` in this repository.
 - `TreatWarningsAsErrors` is enabled, so every warning breaks the build, NuGet warnings (`NU****`)
